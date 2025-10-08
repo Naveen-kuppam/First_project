@@ -567,7 +567,7 @@ i{
 	}
 	.bg1 h1{
 		font-size: 20px;
-		padding-top: 130px;
+		padding-top:80px;
 	}
 	.bg1 p{
 		font-size: 10px;
@@ -618,6 +618,9 @@ i{
 		font-size: 20px;
 		margin-bottom: 10px;
 		text-align: center;
+	}
+	.bg4 button{
+		margin-left:50px;
 	}
 	.bg5{
 		width: 100%;
