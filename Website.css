@@ -567,7 +567,7 @@ i{
 	}
 	.bg1 h1{
 		font-size: 20px;
-		padding-top: 80px;
+		padding-top: 130px;
 	}
 	.bg1 p{
 		font-size: 10px;
@@ -586,14 +586,15 @@ i{
 	.p{
 		text-align: center;
 		margin-bottom:50px ;
+
 	}
 	.p1{
 		display:block;
 		text-align: center;
-		
 	}
 	.p2 {
 		text-align:center;
+		padding: auto;
 	}
 	.p2 p{
 		font-size: 20px;
@@ -611,6 +612,9 @@ i{
 		width: 100%;
 		margin-top: 10px;
 	}
+	.n1 h1{
+		font-size: 30px;
+	}
 	.bg3{
 		display:block;
 	}
@@ -618,9 +622,6 @@ i{
 		font-size: 20px;
 		margin-bottom: 10px;
 		text-align: center;
-	}
-	.bg4 button{
-		margin-left:50px;
 	}
 	.bg5{
 		width: 100%;
@@ -640,18 +641,23 @@ i{
 	}
 	.B button{
 		font-size: 10px;
+		padding-bottom: 20px;
 	}
 	.B p {
     font-size: 10px;
 	}
 	.B h6 {
     font-size: 15px;
+    margin: auto;
 	}
 	.B button {
     padding: 5px 10px;
 	}
 	.B p1 {
     font-size: 10px;
+	}
+	.B{
+		padding: auto;
 	}
 	.C{
 		display: block;
@@ -677,6 +683,12 @@ i{
 	.D2{
 		padding-bottom: 30px;
 	}
+	.D4 h1{
+		font-size: 30px;
+	}
+	.E h1{
+		font-size: 28px;
+	}
 	.F{
 		display: block;
 	}
@@ -701,7 +713,7 @@ i{
 	}
 	.G h2{
 		font-size: 18px;
-		
+		/*text-align: left;*/
 	}
 	.G h1{
 		padding-top: 20px;
@@ -709,6 +721,9 @@ i{
 	}
 	.O{
 		display:block;
+	}
+	.O1 h1{
+		font-size: 30px;
 	}
 	.O1 {
 		text-align: center;
@@ -731,6 +746,12 @@ i{
 		display:block;
 		width: 100%;
 	}
+	.I23 h1{
+		font-size: 35px;
+	}
+	.I23 p{
+		font-size: 30px;
+	}
 	.J{
 		display:block;
 		padding-top: 50px;
@@ -748,6 +769,12 @@ i{
 	.H3 {
 		padding:5px 20px;
 		font-size:10px;
+	}
+	.H5 button{
+		font-size: 10px;
+		text-align: center;
+		align-items: center;
+
 	}
 	.text{
 		padding:5px 25px;
